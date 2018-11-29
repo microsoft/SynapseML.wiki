@@ -11,6 +11,7 @@
 
 * Tag master with the new version (tag with -a to annotate with the
   above release text)
+  -  `git tag -a v0.15`
   - In GH, copy the release text to a release for the tag, use "##"
      for section headers: https://github.com/Azure/mmlspark/tags
      (leave the subject empty, so it'll use the existing tag name)
@@ -22,7 +23,7 @@
 
 * prepare a "mmlspark-X.Y.zip" file:
   - `cd ~/tmp`
-  - `V="0.12"`
+  - `V="0.15"`
   - `U="https://mmlspark.blob.core.windows.net/"`
   - `U+="maven/com/microsoft/ml/spark/mmlspark_2.11"`
   - mmlspark-X.Y.jar:
