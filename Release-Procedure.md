@@ -35,8 +35,7 @@
   - `zip "mmlspark-$V.zip" "mmlspark-$V.jar" "mmlspark-$V.pom"`
   - `rm "mmlspark-$V.jar" "mmlspark-$V.pom"`
 
-* Create a dbc from the e2e examples
- - Upload to public storage
+* Create a dbc from the e2e examples and upload to public storage blob
 
 * https://spark-packages.org/package/Azure/mmlspark
   - version:           X.Y
