@@ -29,10 +29,10 @@
   - mmlspark-X.Y.jar:
       - `curl "$U/$V/mmlspark_2.11-$V.jar" -o "mmlspark-$V.jar"`
   - mmlspark-X.Y.pom
-      - `curl "$U/$V/mmlspark_2.11-$V.pom" | \
+      ```curl "$U/$V/mmlspark_2.11-$V.pom" | \
           sed -e 's#<\(groupId\)>com.microsoft.ml.spark</\1>#<\1>Azure</\1>#' \
               -e 's#<\(artifactId\)>\(mmlspark\)_2.11</\1>#<\1>\2</\1>#' \
-              -e '$a\' > "mmlspark-$V.pom"`
+              -e '$a\' > "mmlspark-$V.pom" 
   - `zip "mmlspark-$V.zip" "mmlspark-$V.jar" "mmlspark-$V.pom"`
   - `rm "mmlspark-$V.jar" "mmlspark-$V.pom"`
 
