@@ -35,6 +35,9 @@
   - `zip "mmlspark-$V.zip" "mmlspark-$V.jar" "mmlspark-$V.pom"`
   - `rm "mmlspark-$V.jar" "mmlspark-$V.pom"`
 
+* Create a dbc from the e2e examples
+ - Upload to public storage
+
 * https://spark-packages.org/package/Azure/mmlspark
   - version:           X.Y
   - git commit sha1:   0123456789012345678901234567890123456789
@@ -47,5 +50,6 @@
 
 * Update the version here:
   - https://github.com/Azure/aztk/wiki/PySpark-on-Azure-with-AZTK
+  - www.aka.ms/spark
 
 * Advertise Release
