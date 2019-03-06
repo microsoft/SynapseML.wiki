@@ -46,7 +46,12 @@
   - file:              <above>
   - `rm "mmlspark-$V.zip"`
 
-* Clean up the redundant tags (X.Y-1.9:non-plus images, X.Y:plus images)
+* add a dbc to the blob 
+  - `./runme TESTS=none`
+  - Go to target dir
+  - Grab Notebooks and upload all to a folder in databricks
+  - Download as a .dbc
+  - upload to blob 
 
 * Update the version here:
   - https://github.com/Azure/aztk/wiki/PySpark-on-Azure-with-AZTK
