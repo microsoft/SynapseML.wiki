@@ -10,7 +10,8 @@
 
 ## New Features
 
-### Vowpal Wabbit on Spark
+### Vowpal Wabbit on Spark: Fast and Sparse Text Analytics
+- For full documentation check out the [VW on Spark Docs](https://github.com/Azure/mmlspark/blob/master/docs/vw.md)
 - Added `VowpalWabbitClassifier` and `VowpalWabbitRegressor`
 - Added [Vowpal Wabbit - Quantile Regression for Drug Discovery.ipynb](https://github.com/Azure/mmlspark/blob/master/notebooks/samples/Vowpal%20Wabbit%20-%20Quantile%20Regression%20for%20Drug%20Discovery.ipynb)
 
