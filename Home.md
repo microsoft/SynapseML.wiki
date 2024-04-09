@@ -1,1 +1,1 @@
-Welcome to the mmlspark wiki!
+https://microsoft.github.io/SynapseML/
